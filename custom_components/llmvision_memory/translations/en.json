@@ -18,7 +18,7 @@
         "name": {"name": "Name", "description": "Who this is."},
         "image_path": {"name": "Image path", "description": "Image file to copy (for example a snapshot)."},
         "camera_entity": {"name": "Camera", "description": "Take a fresh snapshot from this camera instead."},
-        "description": {"name": "Description", "description": "Text the model sees with the photo. Default: 'This is <name>'."},
+        "description": {"name": "Description", "description": "Text the model sees with the photo. Default: 'This is [name]'."},
         "max_per_person": {"name": "Max photos per person", "description": "Older photos of this person beyond this are removed."}
       }
     },
