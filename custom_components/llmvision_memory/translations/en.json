@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LLM Vision Memory",
+        "description": "Adds actions that save people straight into LLM Vision memory. No settings needed."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already set up."
+    }
+  },
+  "services": {
+    "remember": {
+      "name": "Remember person",
+      "description": "Save a photo of a person into LLM Vision memory.",
+      "fields": {
+        "name": {"name": "Name", "description": "Who this is."},
+        "image_path": {"name": "Image path", "description": "Image file to copy (for example a snapshot)."},
+        "camera_entity": {"name": "Camera", "description": "Take a fresh snapshot from this camera instead."},
+        "description": {"name": "Description", "description": "Text the model sees with the photo. Default: 'This is <name>'."},
+        "max_per_person": {"name": "Max photos per person", "description": "Older photos of this person beyond this are removed."}
+      }
+    },
+    "forget": {
+      "name": "Forget person",
+      "description": "Remove all memory photos for a person.",
+      "fields": {
+        "name": {"name": "Name", "description": "Who to forget."},
+        "delete_files": {"name": "Delete files", "description": "Also delete the saved photos."}
+      }
+    },
+    "list": {
+      "name": "List memory",
+      "description": "Return everything in LLM Vision memory."
+    }
+  }
+}

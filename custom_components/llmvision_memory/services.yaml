@@ -1,0 +1,36 @@
+remember:
+  fields:
+    name:
+      required: true
+      example: Alex
+      selector:
+        text:
+    image_path:
+      example: /config/www/snapshots/doorbell_3.jpg
+      selector:
+        text:
+    camera_entity:
+      selector:
+        entity:
+          domain: camera
+    description:
+      example: This is Alex, my wife
+      selector:
+        text:
+    max_per_person:
+      default: 3
+      selector:
+        number:
+          min: 1
+          max: 10
+forget:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    delete_files:
+      default: true
+      selector:
+        boolean:
+list:
